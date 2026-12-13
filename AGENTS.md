@@ -9,4 +9,4 @@ Scratch repository for proving the `project-conductor` task run as a T3 workflow
 3. Implement with `openspec-apply-change` from the change folder, then archive the change (`openspec archive <name> --yes`) in the same branch.
 4. Open a pull request that closes the issue and mark it ready. Commits and the PR title follow Conventional Commits.
 
-The code of a task lives under `src/`, with a test next to it run by `node --test src/`. The check `test` runs `node --test src/` and `openspec validate --all` on every pull request.
+The code of a task lives under `src/`, with a test next to it run by `node --test src/`. Run that and `openspec validate --all` before every push; the repository has no CI checks.
