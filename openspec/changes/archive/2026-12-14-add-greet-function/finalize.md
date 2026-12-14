@@ -9,9 +9,9 @@
 
 - **Branch**: `feat/1-add-a-greet-function`
 - **Base branch**: `main`
-- **Final state**: `pending`
-- **PR URL**: `pending`
-- **Archive**: `pending`
+- **Final state**: `pr-open`
+- **PR URL**: `https://github.com/raidenyn-shadow/conductor-workflow-scratch/pull/5`
+- **Archive**: `openspec/changes/archive/2026-12-14-add-greet-function/`, specs synced: `yes`
 
 ---
 
