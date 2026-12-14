@@ -10,9 +10,9 @@
 
 - **Branch**: `feat/4-add-a-farewell-function`
 - **Base branch**: `main`
-- **Final state**: `pending`
-- **PR URL**: `pending`
-- **Archive**: `pending`
+- **Final state**: `pr-open`
+- **PR URL**: `https://github.com/raidenyn-shadow/conductor-workflow-scratch/pull/6`
+- **Archive**: `openspec/changes/archive/2026-12-14-add-farewell-function/, specs synced: yes`
 
 ---
 
