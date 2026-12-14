@@ -56,6 +56,7 @@ Batched review: 1 rounds, clean
 - Review mode: `batch` (by the criteria).
 - Re-check: holds
 - Reviewer: opencode/ollama-cloud/deepseek-v4.1-flash:1017#high for planning reviews (owner instruction: "Use opencode/ollama-cloud/deepseek-v4.1-flash:1017#high for review.")
+- Reviewer: opencode/ollama-cloud/deepseek-v4.1-flash:1017#high for apply reviews, head review (owner instruction: "Use opencode/ollama-cloud/deepseek-v4.1-flash:1017#high for review.")
 - A missing or empty name returns `Goodbye, world!`: the task leaves it open, and `greet` does the same.
 - Batched review: 1 rounds, clean
 
