@@ -59,6 +59,8 @@ Batched review: 1 rounds, clean
 - Reviewer: opencode/ollama-cloud/deepseek-v4.1-flash:1017#high for apply reviews, head review (owner instruction: "Use opencode/ollama-cloud/deepseek-v4.1-flash:1017#high for review.")
 - A missing or empty name returns `Goodbye, world!`: the task leaves it open, and `greet` does the same.
 - Batched review: 1 rounds, clean
+- Head review: 1 rounds, reviewer opencode/ollama-cloud/deepseek-v4.1-flash:1017#high, clean
+- Head review low findings, not fixed: the three falsy-name assertions share one `test` (ledgered promote candidate); `finalize.md`'s `Next step` line still reads the template's `pr-created` line.
 
 ## Open Questions
 
