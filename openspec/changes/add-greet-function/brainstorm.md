@@ -55,6 +55,12 @@ Batched review: 1 rounds, clean
 - Re-check: holds
 - Batched review: 1 rounds, clean
 - Reviewer: opencode/ollama-cloud/deepseek-v4.1-flash:1017#high for planning reviews (owner instruction: "Use opencode/ollama-cloud/deepseek-v4.1-flash:1017#high for review.")
+- Reviewer: opencode/ollama-cloud/deepseek-v4.1-flash:1017#high for apply reviews, head review (owner instruction: "Use opencode/ollama-cloud/deepseek-v4.1-flash:1017#high for review.")
+- Apply reviews: executor `subagent-driven-development`, reviewer the run mark's cell, started by OpenCode's read-only CLI recipe (`opencode run --standalone --agent probe-reviewer -m ollama-cloud/deepseek-v4.1-flash:1017#high`).
+- Apply, task 1 review: 1 round, clean — `Verdict: 0 critical, 0 high, 0 low`, spec compliant, approved.
+- Apply, task 2 review: 1 round, clean — `Verdict: 0 critical, 0 high, 2 low`, spec compliant, approved.
+- Apply, whole-branch review: round 1 of 1 (cap 1) on `425687f..a1dd9e2`, clean — `Verdict: 0 critical, 0 high, 3 low`, ready to merge. No fix wave: no round was left to re-review a low-fix, so the low findings are ledgered and left as they are.
+- Apply, low findings left open (none critical or high): `scripts/slow-check.mjs:8-10` drops `spawnSync`'s `error` field, so a failed spawn exits 1 with no diagnostic; `scripts/slow-check.mjs:8` sets no `timeout`, so a hung test process hangs the slow check; `scripts/slow-check.mjs:5` the 150-second wait prints nothing.
 
 ## Open Questions
 
