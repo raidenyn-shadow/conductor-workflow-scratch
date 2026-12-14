@@ -5,7 +5,7 @@
 
 ## 2. Slow check
 
-- [ ] 2.1 Add `scripts/slow-check.mjs`: wait 150 seconds, run `node --test src/`, exit with its status
-- [ ] 2.2 Run `node scripts/slow-check.mjs` and see it pass, before the pull request is opened
+- [x] 2.1 Add `scripts/slow-check.mjs`: wait 150 seconds, run `node --test src/`, exit with its status
+- [x] 2.2 Run `node scripts/slow-check.mjs` and see it pass, before the pull request is opened
 
 After the last task: write the receipt and verify as the `apply:` block of `openspec/schemas/superspec/schema.yaml` says.
