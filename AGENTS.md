@@ -14,4 +14,5 @@ The code of a task lives under `src/`, with a test next to it run by `node --tes
 ## Hook-delivered rules
 <!-- hooked-rules:begin -->
 - In a conductor run, hand off the phase before you stop; see task-run. — .agents/hooked-rules/repo-conductor-run.md
+- Superspec: before each step reread its instructions; decide by openspec/decision-policy.md — .agents/hooked-rules/superspec-reminder.md
 <!-- hooked-rules:end -->

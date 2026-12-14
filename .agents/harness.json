@@ -2,7 +2,8 @@
   "hook-runtime": {},
   "hooked-rules": {
     "stops": [
-      "conductor-phase-open"
+      "conductor-phase-open",
+      "superspec-finalize-pending"
     ]
   }
 }
