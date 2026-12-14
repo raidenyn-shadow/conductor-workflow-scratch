@@ -1,0 +1,8 @@
+{
+  "hook-runtime": {},
+  "hooked-rules": {
+    "stops": [
+      "conductor-phase-open"
+    ]
+  }
+}
