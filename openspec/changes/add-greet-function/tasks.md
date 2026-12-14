@@ -1,7 +1,7 @@
 ## 1. Greeting function
 
-- [ ] 1.1 Write the failing test `src/greet.test.mjs` for a given, an empty, a missing (`undefined`, `null`) and a blank name
-- [ ] 1.2 Add `src/greet.mjs` exporting `greet(name)` until `node --test src/` passes
+- [x] 1.1 Write the failing test `src/greet.test.mjs` for a given, an empty, a missing (`undefined`, `null`) and a blank name
+- [x] 1.2 Add `src/greet.mjs` exporting `greet(name)` until `node --test src/` passes
 
 ## 2. Slow check
 
