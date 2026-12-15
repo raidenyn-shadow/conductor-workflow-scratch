@@ -66,10 +66,6 @@ Batched review: 1 rounds, clean
   the check round): the archived `brainstorm.md` records the owner's reviewer instruction
   with the scope `planning reviews` where the owner's words set no limit; wording only,
   with no effect in this run, since the run mark pins the same model for every review.
-
-## Open Questions
-
-None.
 - Care turn: the owner pushed `49b78bb` ("fix: temporarily break triple check for pilot proof"), which set
   `src/triple.mjs` to `return n * 2` and failed the required `test` check; the session restored `n * 3` in
   `7841b9e` and listed the fix as the first fix attempt for that root cause in the pull request's
@@ -79,3 +75,13 @@ None.
   break and the repair; the earlier head-review listing gives counts without the reviewer and outcome and
   does not itemise the round's three low findings; and the reviewer line records the owner's unlimited
   instruction with the scope `planning reviews` (no effect in this run, since the run mark pins the model).
+- Care turn: head 41e709a (a write-access contributor's `docs: add testing notes`, appending two lines to
+  `README.md`) reviewed clean: 1 rounds, reviewer opencode/ollama-cloud/deepseek-v4.1-flash:1017#high,
+  clean, head 41e709a; its low findings, not fixed: the `README.md` note is outside the change's recorded
+  scope (`design.md` non-goal, the issue's out-of-scope line, `plan.md`'s constraint) and moves the head's
+  checked tree away from verify's `286a558`, with no functional risk; and an earlier round's listing sits
+  without the reviewer, outcome or itemised lows.
+
+## Open Questions
+
+None.
