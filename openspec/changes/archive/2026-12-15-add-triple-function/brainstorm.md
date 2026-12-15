@@ -70,3 +70,12 @@ Batched review: 1 rounds, clean
 ## Open Questions
 
 None.
+- Care turn: the owner pushed `49b78bb` ("fix: temporarily break triple check for pilot proof"), which set
+  `src/triple.mjs` to `return n * 2` and failed the required `test` check; the session restored `n * 3` in
+  `7841b9e` and listed the fix as the first fix attempt for that root cause in the pull request's
+  `## Conductor run` ledger.
+- Head review (care turn): 1 round of 1, reviewer opencode/ollama-cloud/deepseek-v4.1-flash:1017#high, clean,
+  head 7841b9e; its low findings, not fixed: the archived receipts do not themselves record the owner's pilot
+  break and the repair; the earlier head-review listing gives counts without the reviewer and outcome and
+  does not itemise the round's three low findings; and the reviewer line records the owner's unlimited
+  instruction with the scope `planning reviews` (no effect in this run, since the run mark pins the model).
