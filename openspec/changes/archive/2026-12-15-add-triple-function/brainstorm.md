@@ -81,6 +81,14 @@ Batched review: 1 rounds, clean
   scope (`design.md` non-goal, the issue's out-of-scope line, `plan.md`'s constraint) and moves the head's
   checked tree away from verify's `286a558`, with no functional risk; and an earlier round's listing sits
   without the reviewer, outcome or itemised lows.
+- Care turn: the write-access comment "Please add a short note about triple() to README.md" (raidenyn)
+  is addressed in `c70cc7d`, a short `## Functions` note in `README.md`, and replied on the thread with that
+  commit; the required `test` check passes and the change is docs-only.
+- Head review (care turn): head `c70cc7d` reviewed clean: 1 round of 1, reviewer
+  opencode/ollama-cloud/deepseek-v4.1-flash:1017#high, clean; its low findings, not fixed: the README edits sit
+  outside every recorded scope statement and move the head's checked tree away from verify's `286a558` (no
+  functional risk, and the note was requested by a write-access comment); `## Functions` lists only `triple`
+  while `greet` and `farewell` exist; and the reviewer-scope wording stays as before.
 
 ## Open Questions
 
