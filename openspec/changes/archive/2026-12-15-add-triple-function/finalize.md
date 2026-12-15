@@ -14,7 +14,7 @@
 
 - **Branch**: `feat/11-pilot-care-add-a-triple-function`
 - **Base branch**: `main`
-- **Final state**: `pr-created`
+- **Final state**: `pr-open`
 - **PR URL**: `https://github.com/raidenyn-shadow/conductor-workflow-scratch/pull/12`
 - **Archive**: `openspec/changes/archive/2026-12-15-add-triple-function/`, specs synced: yes
 
