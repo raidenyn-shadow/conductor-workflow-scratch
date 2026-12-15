@@ -59,6 +59,13 @@ Batched review: 1 rounds, clean
   re-review a fix): the RED step proves a missing module rather than a failing assertion
   (as listed for the batched review); the committed test set pins only the three spec
   values, so a fractional input (`triple(1.5)` is `4.5`) is correct but unasserted.
+- Head review: 1 round of 1, head b7c9bcd, 0 critical, 1 high, 3 low. The high finding,
+  that the archived `finalize.md` recorded `Final state: pr-created` (an Outcome value),
+  is fixed by the session in `finalize.md`, now `pr-open` (commit d0cc737).
+- Head review check round: 0 critical, 0 high, 1 low; low not fixed (nothing is fixed after
+  the check round): the archived `brainstorm.md` records the owner's reviewer instruction
+  with the scope `planning reviews` where the owner's words set no limit; wording only,
+  with no effect in this run, since the run mark pins the same model for every review.
 
 ## Open Questions
 
