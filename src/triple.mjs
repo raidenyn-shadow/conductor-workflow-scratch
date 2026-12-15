@@ -1,3 +1,3 @@
 export function triple(n) {
-  return n * 3;
+  return n * 2;
 }
