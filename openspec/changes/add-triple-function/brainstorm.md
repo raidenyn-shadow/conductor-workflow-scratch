@@ -54,6 +54,11 @@ Batched review: 1 rounds, clean
 - Batched review: 1 rounds, clean
 - Batched review low findings, not fixed: the red step fails on the missing module rather than an assertion (as in the farewell change; one-line function).
 - Non-number input is left unhandled: the task asks for no input policy.
+- Apply, whole-branch review: round 1/1, head ddf37ea, 0 critical, 0 high, 2 low.
+- Apply, whole-branch review low findings, not fixed (cap reached, no round left to
+  re-review a fix): the RED step proves a missing module rather than a failing assertion
+  (as listed for the batched review); the committed test set pins only the three spec
+  values, so a fractional input (`triple(1.5)` is `4.5`) is correct but unasserted.
 
 ## Open Questions
 
