@@ -59,6 +59,24 @@ Batched review: 1 rounds, clean
   the red step fails on the missing module rather than an assertion (one-line function); the OpenSpec-files
   wording of the non-goal does not name the main spec the archive writes (the plan does). Rejected: the
   reviewer line's scope stays `planning reviews`, the scope `task-run` gives the start instruction's sentence.
+- Apply executor: `subagent-driven-development`; the task ran in a `coder` implementer subagent, and the
+  task review and the whole-branch review ran on `opencode/ollama-cloud/deepseek-v4.1-flash:1017#high`
+  (the run mark's `reviewModel`) by the OpenCode read-only recipe.
+- Apply, task 1 review: 1 rounds, `0 critical, 0 high, 1 low` (the test transcripts were summarized rather
+  than pasted verbatim). The low finding is ledgered, not fixed; the diff and evidence are complete enough
+  to verify in aggregate.
+- Apply, whole-branch review: 1 round (the cap), head `18dfe17`, `0 critical, 0 high, 3 low`. With a cap of
+  1 and no critical or high finding the loop ended at round 1, so no fix wave ran and all three lows are
+  ledgered:
+  - the `pong.length === 0` assertion is a proxy for "declares no parameters"; it is exactly the proof the
+    task's acceptance criterion names, so no fix.
+  - the reviewer line in this file was said to narrow the owner's instruction to `planning reviews`;
+    rejected, because `task-run` gives the start instruction's sentence the scope of the phase it starts.
+  - the implementer report misattributed the pre-existing `openspec validate` warning to
+    `farewell-function`; it is `greeting-function` (`openspec/specs/greeting-function/spec.md:5`). The
+    report is ignored workspace evidence, and `verify.md` records the right spec.
+- Apply, verify: the only warning is the pre-existing `greeting-function` Purpose placeholder; the change's
+  own items are all `"valid": true`, so the decision is `PASS_WITH_WARNINGS`.
 
 ## Open Questions
 
