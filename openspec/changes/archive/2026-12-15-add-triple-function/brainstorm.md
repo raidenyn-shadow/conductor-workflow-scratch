@@ -89,6 +89,14 @@ Batched review: 1 rounds, clean
   outside every recorded scope statement and move the head's checked tree away from verify's `286a558` (no
   functional risk, and the note was requested by a write-access comment); `## Functions` lists only `triple`
   while `greet` and `farewell` exist; and the reviewer-scope wording stays as before.
+- Care turn: the owner's answer to the review question, "Add a test for triple(1.5) returning 4.5.", is
+  implemented in `3d28389` (`src/triple.test.mjs` gains the fractional test; `node --test src/` is 10/10) and
+  replied on the pull request with that commit; the earlier statements in this file that the three acceptance
+  values are the whole test set, and that a fractional input is unasserted, are superseded by that test.
+- Head review (care turn): head `3d28389` reviewed clean: 1 round of 1, reviewer
+  opencode/ollama-cloud/deepseek-v4.1-flash:1017#high, clean; lows not fixed: the archive's `9 pass` and
+  checked-tree snapshots are point-in-time and predate the tenth test and the README commits, the README edits
+  sit outside the recorded scope statements, and `## Functions` lists only `triple`.
 
 ## Open Questions
 
