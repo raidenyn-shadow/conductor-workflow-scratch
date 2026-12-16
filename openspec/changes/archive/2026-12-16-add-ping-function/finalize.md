@@ -9,9 +9,9 @@
 
 - **Branch**: `feat/19-add-a-ping-function`
 - **Base branch**: `main`
-- **Final state**: `pending`
-- **PR URL**: `pending`
-- **Archive**: `pending`
+- **Final state**: `pr-open`
+- **PR URL**: `https://github.com/raidenyn-shadow/conductor-workflow-scratch/pull/20`
+- **Archive**: `openspec/changes/archive/2026-12-16-add-ping-function/`, specs synced: yes
 
 ---
 
