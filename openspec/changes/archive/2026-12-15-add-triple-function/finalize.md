@@ -34,7 +34,7 @@
 
 ## Tests
 
-- **Baseline status at finish**: `passing` (`node --test src/`: 9 pass, 0 fail)
+- **Baseline status at finish**: `passing` (`node --test src/`: 10 pass, 0 fail)
 
 ---
 
