@@ -93,3 +93,20 @@ Batched review: 1 rounds, clean
 ## Open Questions
 
 None.
+
+## Questions to the owner
+
+### 2026-12-15: The review on pull request #12 requests an unstated change
+
+Pull request: #12. The review by `raidenyn` (write access) is `CHANGES_REQUESTED`, its body reads
+"Chmage requested", and it carries no inline comments, so no requested change is stated anywhere.
+
+Question: what change should the pull request carry? The options and their consequences:
+
+- **Tell me the change**: I make it under the Monitoring rule, re-review the head and reply with the fixing
+  commit (recommended: the review holds the merge until it is answered).
+- **Treat it as a typo**: I reply on the pull request that nothing changes and why, and the thread goes on to
+  the next ready-gate check.
+- **Take the pull request over**: the thread changes nothing further for this attempt.
+
+**Answer** (from the run's question, recorded 2026-12-15): "Add a test for triple(1.5) returning 4.5."
