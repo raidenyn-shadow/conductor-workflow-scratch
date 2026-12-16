@@ -14,9 +14,9 @@
 
 - **Branch**: `feat/25-add-a-pong-function`
 - **Base branch**: `main`
-- **Final state**: `pending`
-- **PR URL**: `pending`
-- **Archive**: `pending`
+- **Final state**: `pr-open`
+- **PR URL**: `https://github.com/raidenyn-shadow/conductor-workflow-scratch/pull/26`
+- **Archive**: `openspec/changes/archive/2026-12-16-add-pong-function/`, specs synced: yes
 
 ---
 
