@@ -68,6 +68,8 @@ Batched review: 1 rounds, clean
 - Re-check: holds
 - Batched review: 1 rounds, clean
 - Reviewer: claudeAgent/claude-opus-5-5#medium for planning reviews (owner instruction: "Use claudeAgent/claude-opus-5-5#medium for review.")
+- Task 1 review: 1 round, reviewer claudeAgent/claude-opus-5-5#medium, clean (0 critical, 0 high, 0 low)
+- Apply, whole-branch review: round 1/1, head 201c0cd, 0 critical, 0 high, 0 low, reviewer claudeAgent/claude-opus-5-5#medium (cap 1, effective cap 1; clean, so no re-review round)
 
 ## Open Questions
 
