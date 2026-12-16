@@ -97,6 +97,19 @@ Batched review: 1 rounds, clean
   opencode/ollama-cloud/deepseek-v4.1-flash:1017#high, clean; lows not fixed: the archive's `9 pass` and
   checked-tree snapshots are point-in-time and predate the tenth test and the README commits, the README edits
   sit outside the recorded scope statements, and `## Functions` lists only `triple`.
+- Care turn: the base moved to `a2cf891` (README line "Pilot base-move note for strict branch-update
+  proof.") and the pull request conflicted; the conflict was resolved by merging `origin/main` in `9682a06`,
+  keeping the base's note, the branch's note and the `## Functions` section; the tests pass 10/10.
+- Head review (care turn): head `9682a06` reviewed with 1 high finding, that the verification receipt no longer
+  described the shipped tree and finalize's checked-tree gate would fail; fixed by the session in `b28f69f`
+  (apply iteration 2 over `0f33d89..9682a06`, verify re-run at head `9682a06` with checked tree `ed863a9`,
+  finalize's baseline 10 pass).
+- Head review check round: 0 critical, 0 high, 7 low; lows not fixed (nothing is fixed after the check round):
+  the pull request body's iteration and warning text will be corrected with this line, `verify.md`'s new drift
+  paragraph credits the README note to the wrong commit and omits the base merge's record, the pull request
+  still carries the owner's `CHANGES_REQUESTED` review, `## Functions` lists only `triple`, the README edits
+  still contradict the archived scope statements, the fractional test has no scenario counterpart, and
+  `verify.md` §5's "`git status --porcelain` printed nothing" overstates at the record.
 
 ## Open Questions
 
