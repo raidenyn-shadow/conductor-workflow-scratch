@@ -77,6 +77,17 @@ Batched review: 1 rounds, clean
     report is ignored workspace evidence, and `verify.md` records the right spec.
 - Apply, verify: the only warning is the pre-existing `greeting-function` Purpose placeholder; the change's
   own items are all `"valid": true`, so the decision is `PASS_WITH_WARNINGS`.
+- Head review: 1 round, reviewer `opencode/ollama-cloud/deepseek-v4.1-flash:1017#high`, head `df8e8f4`,
+  `0 critical, 0 high, 3 low` — outcome `clean`. The three lows are listed, not fixed:
+  - the reviewer line above narrows the owner's instruction to `planning reviews`; left as it is for the
+    same reason as in the apply review — `task-run` gives the start instruction's sentence the scope of
+    the phase it starts.
+  - `design.md`'s non-goal says "files outside `src/` other than this change's own OpenSpec files", while
+    the archive also writes `openspec/specs/pong-function/spec.md`; the task and `plan.md` allow that
+    write, so this is wording only.
+  - `verify.md`'s check 5 names only `apply.md` as uncommitted, while the apply listings in this file were
+    also uncommitted at that moment; both are exempt from check 5 and from the checked tree, so the
+    recorded tree and the decision stand.
 
 ## Open Questions
 
